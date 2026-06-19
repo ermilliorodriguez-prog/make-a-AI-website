@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nederlandse Drill Muziek</title>
+<style>
+body{
+    background:#111;
+    color:#fff;
+    font-family:Arial,sans-serif;
+}
+a{
+    color:#00ccff;
+    text-decoration:none;
+}
+a:hover{
+    color:#fff;
+}
+</style>
+</head>
+<body>
+
+<h1>Nederlandse Drill Muziek</h1>
+
+<h2>11FOG</h2>
+<ul>
+<li><a href="https://www.youtube.com/results?search_query=11FOG+Pressure" target="_blank">11FOG - Pressure</a></li>
+<li><a href="https://www.youtube.com/results?search_query=11FOG+GetBack" target="_blank">11FOG - GetBack</a></li>
+<li><a href="https://www.youtube.com/results?search_query=11FOG+Active" target="_blank">11FOG - Active</a></li>
+<li><a href="https://www.youtube.com/results?search_query=11FOG+No+Mannerz" target="_blank">11FOG - No Mannerz</a></li>
+<li><a href="https://www.youtube.com/results?search_query=11FOG+Facts" target="_blank">11FOG - Facts</a></li>
+<li><a href="https://www.youtube.com/results?search_query=11FOG+Doomsday" target="_blank">11FOG - Doomsday</a></li>
+<li><a href="https://www.youtube.com/results?search_query=11FOG+Zone+Drillaz" target="_blank">11FOG - Zone Drillaz</a></li>
+</ul>
+
+<h2>Andere Nederlandse Drill</h2>
+<ul>
+<li><a href="https://www.youtube.com/results?search_query=73+De+Pijp+Drill" target="_blank">73 De Pijp</a></li>
+<li><a href="https://www.youtube.com/results?search_query=KSB+Drill" target="_blank">KSB</a></li>
+<li><a href="https://www.youtube.com/results?search_query=EDG+Drill" target="_blank">EDG</a></li>
+<li><a href="https://www.youtube.com/results?search_query=Qlas+Blacka+Verlof" target="_blank">Qlas & Blacka - Verlof</a></li>
+<li><a href="https://www.youtube.com/results?search_query=Qlas+Blacka+Shooter" target="_blank">Qlas & Blacka - Shooter</a></li>
+<li><a href="https://www.youtube.com/results?search_query=Karma+K+Drill" target="_blank">Karma K</a></li>
+<li><a href="https://www.youtube.com/results?search_query=TY+73+Drill" target="_blank">T.Y</a></li>
+<li><a href="https://www.youtube.com/results?search_query=Gogetter+Drill" target="_blank">Gogetter</a></li>
+<li><a href="https://www.youtube.com/results?search_query=JoeyAK+Drill" target="_blank">JoeyAK</a></li>
+<li><a href="https://www.youtube.com/results?search_query=TAVV+Drill" target="_blank">TAVV</a></li>
+</ul>
+
+</body>
+</html>
